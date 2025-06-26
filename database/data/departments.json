@@ -1,0 +1,126 @@
+{
+    "success": true,
+    "count": 33,
+    "data": [
+        {
+            "department_id": 1,
+            "department_name": "Admin & HR",
+            "department_create_date": "2023-06-12T04:54:54.000Z",
+            "agency_id": null
+        },
+        {
+            "department_id": 9,
+            "department_name": "Audit",
+            "department_create_date": "2023-06-12T04:54:54.000Z",
+            "agency_id": null
+        },
+        {
+            "department_id": 22,
+            "department_name": "Customer Service",
+            "department_create_date": "2023-07-10T10:37:34.000Z",
+            "agency_id": null
+        },
+        {
+            "department_id": 2,
+            "department_name": "Finance & Accounts",
+            "department_create_date": "2023-06-12T04:54:54.000Z",
+            "agency_id": null
+        },
+        {
+            "department_id": 18,
+            "department_name": "Finance and Accounting",
+            "department_create_date": "2023-07-10T10:37:34.000Z",
+            "agency_id": null
+        },
+        {
+            "department_id": 10,
+            "department_name": "Hajj & Umrah",
+            "department_create_date": "2023-06-12T04:54:54.000Z",
+            "agency_id": null
+        },
+        {
+            "department_id": 17,
+            "department_name": "Human Resources (HR)",
+            "department_create_date": "2023-07-10T10:37:34.000Z",
+            "agency_id": null
+        },
+        {
+            "department_id": 21,
+            "department_name": "Information Technology (IT)",
+            "department_create_date": "2023-07-10T10:37:34.000Z",
+            "agency_id": null
+        },
+        {
+            "department_id": 6,
+            "department_name": "IT & Technology",
+            "department_create_date": "2023-06-12T04:54:54.000Z",
+            "agency_id": null
+        },
+        {
+            "department_id": 4,
+            "department_name": "Management",
+            "department_create_date": "2023-06-12T04:54:54.000Z",
+            "agency_id": null
+        },
+        {
+            "department_id": 3,
+            "department_name": "Office Assistance",
+            "department_create_date": "2023-06-12T04:54:54.000Z",
+            "agency_id": null
+        },
+        {
+            "department_id": 20,
+            "department_name": "Operations",
+            "department_create_date": "2023-07-10T10:37:34.000Z",
+            "agency_id": null
+        },
+        {
+            "department_id": 24,
+            "department_name": "Production or Manufacturing",
+            "department_create_date": "2023-07-10T10:37:34.000Z",
+            "agency_id": null
+        },
+        {
+            "department_id": 25,
+            "department_name": "Quality Assurance (QA)",
+            "department_create_date": "2023-07-10T10:37:34.000Z",
+            "agency_id": null
+        },
+        {
+            "department_id": 23,
+            "department_name": "Research and Development (R&D)",
+            "department_create_date": "2023-07-10T10:37:34.000Z",
+            "agency_id": null
+        },
+        {
+            "department_id": 5,
+            "department_name": "Reservation & Ticket",
+            "department_create_date": "2023-06-12T04:54:54.000Z",
+            "agency_id": null
+        },
+        {
+            "department_id": 7,
+            "department_name": "Sales & Marketing",
+            "department_create_date": "2023-06-12T04:54:54.000Z",
+            "agency_id": null
+        },
+        {
+            "department_id": 19,
+            "department_name": "Sales and Marketing",
+            "department_create_date": "2023-07-10T10:37:34.000Z",
+            "agency_id": null
+        },
+        {
+            "department_id": 26,
+            "department_name": "Supply Chain or Logistics",
+            "department_create_date": "2023-07-10T10:37:34.000Z",
+            "agency_id": null
+        },
+        {
+            "department_id": 8,
+            "department_name": "Visa Department",
+            "department_create_date": "2023-06-12T04:54:54.000Z",
+            "agency_id": null
+        }
+    ]
+}

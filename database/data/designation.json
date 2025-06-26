@@ -1,0 +1,62 @@
+{
+    "success": true,
+    "count": 20,
+    "data": [
+        {
+            "designation_id": 6,
+            "designation_name": "Business Development Manager",
+            "designation_create_date": "2023-06-12T05:01:49.000Z",
+            "designation_created_by": 1,
+            "designation_is_deleted": 0,
+            "agency_id": null
+        },
+        {
+            "designation_id": 2,
+            "designation_name": "Chief Executive",
+            "designation_create_date": "2023-06-12T05:01:49.000Z",
+            "designation_created_by": 1,
+            "designation_is_deleted": 0,
+            "agency_id": null
+        },
+        {
+            "designation_id": 5,
+            "designation_name": "Customer Relationship Manager",
+            "designation_create_date": "2023-06-12T05:01:49.000Z",
+            "designation_created_by": 1,
+            "designation_is_deleted": 0,
+            "agency_id": null
+        },
+        {
+            "designation_id": 4,
+            "designation_name": "IT Officer",
+            "designation_create_date": "2023-06-12T05:01:49.000Z",
+            "designation_created_by": 1,
+            "designation_is_deleted": 0,
+            "agency_id": null
+        },
+        {
+            "designation_id": 1,
+            "designation_name": "Managing Director",
+            "designation_create_date": "2023-06-12T05:01:49.000Z",
+            "designation_created_by": 1,
+            "designation_is_deleted": 0,
+            "agency_id": null
+        },
+        {
+            "designation_id": 3,
+            "designation_name": "Sales Man",
+            "designation_create_date": "2023-06-12T05:01:49.000Z",
+            "designation_created_by": 1,
+            "designation_is_deleted": 0,
+            "agency_id": null
+        },
+        {
+            "designation_id": 7,
+            "designation_name": "Tour Operation",
+            "designation_create_date": "2023-06-12T05:01:49.000Z",
+            "designation_created_by": 1,
+            "designation_is_deleted": 0,
+            "agency_id": null
+        }
+    ]
+}

@@ -1,0 +1,291 @@
+.theme-card {
+    background-color: #fff;
+    border-radius: 4px;
+    border: none;
+    box-shadow:
+        rgba(50, 50, 93, 0.25) 0px 2px 5px -1px,
+        rgba(0, 0, 0, 0.3) 0px 1px 3px -1px;
+    transition: all 0.3s ease;
+    &:hover {
+        box-shadow:
+            rgba(50, 50, 93, 0.25) 0px 6px 12px -2px,
+            rgba(0, 0, 0, 0.3) 0px 3px 7px -3px;
+    }
+    .theme-image {
+        img {
+            height: 200px;
+            width: 100%;
+            object-fit: cover;
+            border-bottom: 2px solid #000;
+            border-radius: 4px;
+        }
+    }
+    .theme-details {
+        padding: 8px;
+        h5 {
+            font-weight: 600;
+        }
+        h6 {
+            font-size: 14px;
+        }
+        p {
+            min-height: 72px;
+            font-size: 14px;
+        }
+        .theme-actions {
+            margin-top: 8px;
+            display: flex;
+            flex-wrap: wrap;
+            row-gap: 8px;
+            a {
+                text-decoration: none;
+            }
+            .theme-edit-btn {
+                color: #fff;
+                background-color: #23b7e9;
+                border: none;
+                padding: 4px 15px;
+                margin-right: 10px;
+                border-radius: 5px;
+                font-size: 13px;
+                font-weight: 500;
+                transition: all 0.3s ease;
+                &:hover {
+                    color: #fff;
+                    background-color: #00a3da;
+                }
+                &:focus {
+                    box-shadow: none;
+                    outline: none;
+                }
+            }
+            .theme-delete-btn {
+                background-color: rgb(230, 83, 60);
+                color: #fff;
+                border: none;
+                padding: 4px 15px;
+                margin-right: 10px;
+                border-radius: 5px;
+                font-size: 13px;
+                font-weight: 500;
+                transition: all 0.3s ease;
+                &:hover {
+                    background-color: #e2351b;
+                    color: #fff;
+                }
+                &:focus {
+                    box-shadow: none;
+                    outline: none;
+                }
+            }
+            .theme-active-btn {
+                background-color: #5351ec;
+                color: #fff;
+                border: none;
+                padding: 4px 15px;
+                margin-right: 10px;
+                border-radius: 5px;
+                font-size: 13px;
+                font-weight: 500;
+                transition: all 0.3s ease;
+                &:hover {
+                    background-color: #2623e9;
+                    color: #fff;
+                }
+                &:focus {
+                    box-shadow: none;
+                    outline: none;
+                }
+            }
+            .theme-deactive-btn {
+                background-color: #e4ecf2;
+                color: #333335;
+                border: none;
+                padding: 4px 15px;
+                margin-right: 10px;
+                border-radius: 5px;
+                font-size: 13px;
+                font-weight: 500;
+                cursor: no-drop;
+                transition: all 0.3s ease;
+                &:hover {
+                    background-color: #e4ecf2;
+                    color: #333335;
+                }
+                &:focus {
+                    box-shadow: none;
+                    outline: none;
+                }
+            }
+            .theme-preview-btn {
+                background-color: #f5b849;
+                color: #fff;
+                border: none;
+                padding: 4px 15px;
+                margin-right: 10px;
+                border-radius: 5px;
+                font-size: 13px;
+                font-weight: 500;
+                transition: all 0.3s ease;
+                &:hover {
+                    background-color: #eea216;
+                    color: #fff;
+                }
+                &:focus {
+                    box-shadow: none;
+                    outline: none;
+                }
+            }
+        }
+    }
+}
+
+.field {
+    box-shadow: rgba(0, 0, 0, 0.16) 0px 3px 6px, rgba(0, 0, 0, 0.23) 0px 3px 6px;
+    cursor: pointer;
+    position: relative;
+    max-height: 194px;
+    height: 100%;
+    width: 100%;
+}
+
+.field img {
+    height: calc(100% - 30px);
+    width: 100%;
+    object-fit: contain;
+    padding-top: 10px;
+}
+
+.field .delete-btn {
+    position: absolute;
+    background-color: rgba(230, 83, 60, 0.1);
+    color: rgb(230, 83, 60);
+    font-size: 13px;
+    font-weight: 600;
+    bottom: 0;
+    width: 100%;
+    text-align: center;
+    padding: 5px;
+    transition: all 0.3s ease;
+}
+
+.field .delete-btn:hover {
+    background-color: rgb(230, 83, 60);
+    color: #fff;
+}
+
+.add-button-block {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    max-height: 194px;
+    height: 100%;
+    box-shadow: rgba(0, 0, 0, 0.16) 0px 3px 6px, rgba(0, 0, 0, 0.23) 0px 3px 6px;
+    cursor: pointer;
+}
+
+.add-button-block i {
+    font-size: 100px;
+    color: green;
+}
+
+label.radio-card {
+    cursor: pointer;
+    width: 100%;
+
+    .card-content-wrapper {
+        background: #fff;
+        border: 2px solid #d3d3d3;
+        max-width: 280px;
+        height: 100%;
+        display: grid;
+        position: relative;
+        box-shadow: 0 2px 4px 0 rgba(219, 215, 215, 0.04);
+        transition: 200ms linear;
+    }
+
+    .check-icon {
+        width: 20px;
+        height: 20px;
+        display: inline-block;
+        border: solid 2px #e3e3e3;
+        border-radius: 50%;
+        transition: 200ms linear;
+        position: absolute;
+        top: 5px;
+        left: 5px;
+
+        &:before {
+            content: "";
+            position: absolute;
+            inset: 0;
+            background-image: url("data:image/svg+xml,%3Csvg width='12' height='9' viewBox='0 0 12 9' fill='none' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M0.93552 4.58423C0.890286 4.53718 0.854262 4.48209 0.829309 4.42179C0.779553 4.28741 0.779553 4.13965 0.829309 4.00527C0.853759 3.94471 0.889842 3.88952 0.93552 3.84283L1.68941 3.12018C1.73378 3.06821 1.7893 3.02692 1.85185 2.99939C1.91206 2.97215 1.97736 2.95796 2.04345 2.95774C2.11507 2.95635 2.18613 2.97056 2.2517 2.99939C2.31652 3.02822 2.3752 3.06922 2.42456 3.12018L4.69872 5.39851L9.58026 0.516971C9.62828 0.466328 9.68554 0.42533 9.74895 0.396182C9.81468 0.367844 9.88563 0.353653 9.95721 0.354531C10.0244 0.354903 10.0907 0.369582 10.1517 0.397592C10.2128 0.425602 10.2672 0.466298 10.3112 0.516971L11.0651 1.25003C11.1108 1.29672 11.1469 1.35191 11.1713 1.41247C11.2211 1.54686 11.2211 1.69461 11.1713 1.82899C11.1464 1.88929 11.1104 1.94439 11.0651 1.99143L5.06525 7.96007C5.02054 8.0122 4.96514 8.0541 4.90281 8.08294C4.76944 8.13802 4.61967 8.13802 4.4863 8.08294C4.42397 8.0541 4.36857 8.0122 4.32386 7.96007L0.93552 4.58423Z' fill='white'/%3E%3C/svg%3E%0A");
+            background-repeat: no-repeat;
+            background-size: 12px;
+            background-position: center center;
+            transform: scale(1.6);
+            transition: 200ms linear;
+            opacity: 0;
+        }
+    }
+
+    input[type="radio"] {
+        appearance: none;
+        -webkit-appearance: none;
+        -moz-appearance: none;
+
+        &:checked + .card-content-wrapper {
+            border: 2px solid #3057d5;
+            box-shadow:
+                0 2px 4px 0 rgba(219, 215, 215, 0.5),
+                0 0 0 2px #3057d5;
+
+            .check-icon {
+                background: #3057d5;
+                border-color: #3057d5;
+                transform: scale(1.2);
+
+                &:before {
+                    transform: scale(1);
+                    opacity: 1;
+                }
+            }
+        }
+
+        &:focus + .card-content-wrapper .check-icon {
+            box-shadow: none;
+            border-color: #3056d5;
+        }
+    }
+
+    .card-content {
+        h4 {
+            font-size: 16px;
+            letter-spacing: -0.24px;
+            text-align: center;
+            color: #1f2949;
+            margin-bottom: 10px;
+        }
+
+        h5 {
+            font-size: 14px;
+            line-height: 1.4;
+            text-align: center;
+            color: #686d73;
+        }
+    }
+}
+
+.color-preview {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    width: 100%;
+    margin-bottom: 10px;
+}
+
+.color-box {
+    width: 100%;
+    height: 20px;
+    border: 1px solid #ddd;
+}

@@ -1,0 +1,126 @@
+{
+    "success": true,
+    "count": 34,
+    "data": [
+        {
+            "rtype_id": 21,
+            "rtype_name": "Lanai Room",
+            "rtype_create_date": "2023-06-21T08:11:46.000Z",
+            "agency_id": null
+        },
+        {
+            "rtype_id": 20,
+            "rtype_name": "Penthouse Room",
+            "rtype_create_date": "2023-06-21T08:11:46.000Z",
+            "agency_id": null
+        },
+        {
+            "rtype_id": 19,
+            "rtype_name": "Hospitality Room",
+            "rtype_create_date": "2023-06-21T08:11:46.000Z",
+            "agency_id": null
+        },
+        {
+            "rtype_id": 18,
+            "rtype_name": "Efficiency Room",
+            "rtype_create_date": "2023-06-21T08:11:46.000Z",
+            "agency_id": null
+        },
+        {
+            "rtype_id": 17,
+            "rtype_name": "Duplex Room",
+            "rtype_create_date": "2023-06-21T08:11:46.000Z",
+            "agency_id": null
+        },
+        {
+            "rtype_id": 16,
+            "rtype_name": "Suite Room",
+            "rtype_create_date": "2023-06-21T08:11:46.000Z",
+            "agency_id": null
+        },
+        {
+            "rtype_id": 15,
+            "rtype_name": "Cabana Room",
+            "rtype_create_date": "2023-06-21T08:11:46.000Z",
+            "agency_id": null
+        },
+        {
+            "rtype_id": 14,
+            "rtype_name": "Studio Room",
+            "rtype_create_date": "2023-06-21T08:11:46.000Z",
+            "agency_id": null
+        },
+        {
+            "rtype_id": 13,
+            "rtype_name": "Parlour Room",
+            "rtype_create_date": "2023-06-21T08:11:46.000Z",
+            "agency_id": null
+        },
+        {
+            "rtype_id": 12,
+            "rtype_name": "Adjacent Room",
+            "rtype_create_date": "2023-06-21T08:11:46.000Z",
+            "agency_id": null
+        },
+        {
+            "rtype_id": 11,
+            "rtype_name": "Adjoining Room",
+            "rtype_create_date": "2023-06-21T08:11:46.000Z",
+            "agency_id": null
+        },
+        {
+            "rtype_id": 10,
+            "rtype_name": "Interconnecting Room",
+            "rtype_create_date": "2023-06-21T08:11:46.000Z",
+            "agency_id": null
+        },
+        {
+            "rtype_id": 9,
+            "rtype_name": "Queen Room",
+            "rtype_create_date": "2023-06-21T08:11:46.000Z",
+            "agency_id": null
+        },
+        {
+            "rtype_id": 8,
+            "rtype_name": "King Room",
+            "rtype_create_date": "2023-06-21T08:11:46.000Z",
+            "agency_id": null
+        },
+        {
+            "rtype_id": 7,
+            "rtype_name": "Double-Double Room",
+            "rtype_create_date": "2023-06-21T08:11:46.000Z",
+            "agency_id": null
+        },
+        {
+            "rtype_id": 6,
+            "rtype_name": "Hollywood Twin Room",
+            "rtype_create_date": "2023-06-21T08:11:46.000Z",
+            "agency_id": null
+        },
+        {
+            "rtype_id": 5,
+            "rtype_name": "Quad Room",
+            "rtype_create_date": "2023-06-21T08:11:46.000Z",
+            "agency_id": null
+        },
+        {
+            "rtype_id": 4,
+            "rtype_name": "Triple Room",
+            "rtype_create_date": "2023-06-21T08:11:46.000Z",
+            "agency_id": null
+        },
+        {
+            "rtype_id": 3,
+            "rtype_name": "Double Room",
+            "rtype_create_date": "2023-06-21T08:11:46.000Z",
+            "agency_id": null
+        },
+        {
+            "rtype_id": 2,
+            "rtype_name": "Twin Room",
+            "rtype_create_date": "2023-06-21T08:11:46.000Z",
+            "agency_id": null
+        }
+    ]
+}

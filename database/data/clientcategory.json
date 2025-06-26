@@ -1,0 +1,104 @@
+{
+    "success": true,
+    "count": 14,
+    "data": [
+        {
+            "category_id": 1,
+            "category_title": "All-Services",
+            "category_prefix": "ALL",
+            "agency_id": null,
+            "category_is_deleted": 0
+        },
+        {
+            "category_id": 2,
+            "category_title": "Air Ticket",
+            "category_prefix": "AIT",
+            "agency_id": null,
+            "category_is_deleted": 0
+        },
+        {
+            "category_id": 3,
+            "category_title": "Hajj",
+            "category_prefix": "HAJJ",
+            "agency_id": null,
+            "category_is_deleted": 0
+        },
+        {
+            "category_id": 4,
+            "category_title": "Others",
+            "category_prefix": "OTHER",
+            "agency_id": null,
+            "category_is_deleted": 0
+        },
+        {
+            "category_id": 5,
+            "category_title": "Tour Package",
+            "category_prefix": "TOUR",
+            "agency_id": null,
+            "category_is_deleted": 0
+        },
+        {
+            "category_id": 6,
+            "category_title": "Personal",
+            "category_prefix": "PERSONAL",
+            "agency_id": null,
+            "category_is_deleted": 0
+        },
+        {
+            "category_id": 7,
+            "category_title": "Umrah",
+            "category_prefix": "UMRAH",
+            "agency_id": null,
+            "category_is_deleted": 0
+        },
+        {
+            "category_id": 8,
+            "category_title": "Visa",
+            "category_prefix": "VISA",
+            "agency_id": null,
+            "category_is_deleted": 0
+        },
+        {
+            "category_id": 25,
+            "category_title": "Passport Making",
+            "category_prefix": "PSS",
+            "agency_id": null,
+            "category_is_deleted": 0
+        },
+        {
+            "category_id": 26,
+            "category_title": "Package",
+            "category_prefix": "PK",
+            "agency_id": null,
+            "category_is_deleted": 0
+        },
+        {
+            "category_id": 27,
+            "category_title": "Saudi Manpower",
+            "category_prefix": "SWDI",
+            "agency_id": null,
+            "category_is_deleted": 0
+        },
+        {
+            "category_id": 28,
+            "category_title": "Loan",
+            "category_prefix": "LAON",
+            "agency_id": null,
+            "category_is_deleted": 0
+        },
+        {
+            "category_id": 29,
+            "category_title": "Hotel",
+            "category_prefix": "HTL",
+            "agency_id": null,
+            "category_is_deleted": 0
+        },
+        {
+            "category_id": 30,
+            "category_title": "Notary",
+            "category_prefix": "NTRY",
+            "agency_id": null,
+            "category_is_deleted": 0
+        }
+    ]
+}

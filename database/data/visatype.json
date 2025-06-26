@@ -1,0 +1,66 @@
+{
+    "success": true,
+    "count": 24,
+    "data": [
+        {
+            "type_id": 2,
+            "type_name": "Business Visa",
+            "type_created_by": null,
+            "agency_id": null
+        },
+        {
+            "type_id": 9,
+            "type_name": "Diplomatic Visa",
+            "type_created_by": null,
+            "agency_id": null
+        },
+        {
+            "type_id": 7,
+            "type_name": "Family Visa",
+            "type_created_by": null,
+            "agency_id": null
+        },
+        {
+            "type_id": 6,
+            "type_name": "Permanent Residence Visa",
+            "type_created_by": null,
+            "agency_id": null
+        },
+        {
+            "type_id": 10,
+            "type_name": "Refugee Visa",
+            "type_created_by": null,
+            "agency_id": null
+        },
+        {
+            "type_id": 3,
+            "type_name": "Student Visa",
+            "type_created_by": null,
+            "agency_id": null
+        },
+        {
+            "type_id": 5,
+            "type_name": "Temporary Work Visa",
+            "type_created_by": null,
+            "agency_id": null
+        },
+        {
+            "type_id": 1,
+            "type_name": "Tourist Visa",
+            "type_created_by": null,
+            "agency_id": null
+        },
+        {
+            "type_id": 8,
+            "type_name": "Transit Visa",
+            "type_created_by": null,
+            "agency_id": null
+        },
+        {
+            "type_id": 4,
+            "type_name": "Work Visa",
+            "type_created_by": null,
+            "agency_id": null
+        }
+    ]
+}

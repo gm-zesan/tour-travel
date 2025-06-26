@@ -1,0 +1,3343 @@
+{
+    "data": [
+        {
+            "name": "Thakurgaon",
+            "country_id": "50",
+            "state_name": null,
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Tangail",
+            "country_id": "50",
+            "state_name": null,
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Sylhet",
+            "country_id": "50",
+            "state_name": null,
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Sunamganj",
+            "country_id": "50",
+            "state_name": null,
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Sirajganj",
+            "country_id": "50",
+            "state_name": null,
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Sherpur",
+            "country_id": "50",
+            "state_name": null,
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Shariatpur",
+            "country_id": "50",
+            "state_name": null,
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Satkhira",
+            "country_id": "50",
+            "state_name": null,
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Rangpur",
+            "country_id": "50",
+            "state_name": null,
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Rangamati",
+            "country_id": "50",
+            "state_name": null,
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Rajshahi",
+            "country_id": "50",
+            "state_name": null,
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Rajbari",
+            "country_id": "50",
+            "state_name": null,
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Pirojpur",
+            "country_id": "50",
+            "state_name": null,
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Patuakhali",
+            "country_id": "50",
+            "state_name": null,
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Panchagarh",
+            "country_id": "50",
+            "state_name": null,
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Pabna",
+            "country_id": "50",
+            "state_name": null,
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Noakhali",
+            "country_id": "50",
+            "state_name": null,
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Nilphamari",
+            "country_id": "50",
+            "state_name": null,
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Netrakona",
+            "country_id": "50",
+            "state_name": null,
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Nawabganj",
+            "country_id": "50",
+            "state_name": null,
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Natore",
+            "country_id": "50",
+            "state_name": null,
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Narsingdi",
+            "country_id": "50",
+            "state_name": null,
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Narayanganj",
+            "country_id": "50",
+            "state_name": null,
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Narail",
+            "country_id": "50",
+            "state_name": null,
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Naogaon",
+            "country_id": "50",
+            "state_name": null,
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Mymensingh",
+            "country_id": "50",
+            "state_name": null,
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Munshiganj",
+            "country_id": "50",
+            "state_name": null,
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Moulvibazar",
+            "country_id": "50",
+            "state_name": null,
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Meherpur",
+            "country_id": "50",
+            "state_name": null,
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Manikganj",
+            "country_id": "50",
+            "state_name": null,
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Magura",
+            "country_id": "50",
+            "state_name": null,
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Madaripur",
+            "country_id": "50",
+            "state_name": null,
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Lalmonirhat",
+            "country_id": "50",
+            "state_name": null,
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Lakshmipur",
+            "country_id": "50",
+            "state_name": null,
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Kushtia",
+            "country_id": "50",
+            "state_name": null,
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Kurigram",
+            "country_id": "50",
+            "state_name": null,
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Kishoreganj",
+            "country_id": "50",
+            "state_name": null,
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Khulna",
+            "country_id": "50",
+            "state_name": null,
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Khagrachari",
+            "country_id": "50",
+            "state_name": null,
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Joypurhat",
+            "country_id": "50",
+            "state_name": null,
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Jhenaidah",
+            "country_id": "50",
+            "state_name": null,
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Jhalokati",
+            "country_id": "50",
+            "state_name": null,
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Jessore",
+            "country_id": "50",
+            "state_name": null,
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Jamalpur",
+            "country_id": "50",
+            "state_name": null,
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Habiganj",
+            "country_id": "50",
+            "state_name": null,
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Gopalganj",
+            "country_id": "50",
+            "state_name": null,
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Gazipur",
+            "country_id": "50",
+            "state_name": null,
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Gaibandha",
+            "country_id": "50",
+            "state_name": null,
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Feni",
+            "country_id": "50",
+            "state_name": null,
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Faridpur",
+            "country_id": "50",
+            "state_name": null,
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Dinajpur",
+            "country_id": "50",
+            "state_name": null,
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Dhaka",
+            "country_id": "50",
+            "state_name": null,
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Cox's Bazar",
+            "country_id": "50",
+            "state_name": null,
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Comilla",
+            "country_id": "50",
+            "state_name": null,
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Chuadanga",
+            "country_id": "50",
+            "state_name": null,
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Chittagong",
+            "country_id": "50",
+            "state_name": null,
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Chapainawabganj",
+            "country_id": "50",
+            "state_name": null,
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Chandpur",
+            "country_id": "50",
+            "state_name": null,
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Brahmanbaria",
+            "country_id": "50",
+            "state_name": null,
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Bogra",
+            "country_id": "50",
+            "state_name": null,
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Bhola",
+            "country_id": "50",
+            "state_name": null,
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Barisal",
+            "country_id": "50",
+            "state_name": null,
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Barguna",
+            "country_id": "50",
+            "state_name": null,
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Bandarban",
+            "country_id": "50",
+            "state_name": null,
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Bagerhat",
+            "country_id": "50",
+            "state_name": null,
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Abha",
+            "country_id": "682",
+            "state_name": "'Asir",
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Al Majāridah",
+            "country_id": "682",
+            "state_name": "'Asir",
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Al Qahab",
+            "country_id": "682",
+            "state_name": "'Asir",
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Khamis Mushait",
+            "country_id": "682",
+            "state_name": "'Asir",
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Ma`riyah",
+            "country_id": "682",
+            "state_name": "'Asir",
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Mifa",
+            "country_id": "682",
+            "state_name": "'Asir",
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Munayzir",
+            "country_id": "682",
+            "state_name": "'Asir",
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Tabālah",
+            "country_id": "682",
+            "state_name": "'Asir",
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Al Bahah",
+            "country_id": "682",
+            "state_name": "Al Bahah",
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Al Mindak",
+            "country_id": "682",
+            "state_name": "Al Bahah",
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Hajrah",
+            "country_id": "682",
+            "state_name": "Al Bahah",
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Al Isawiyah",
+            "country_id": "682",
+            "state_name": "Al Jawf",
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Al-Haditha",
+            "country_id": "682",
+            "state_name": "Al Jawf",
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Halat Ammar",
+            "country_id": "682",
+            "state_name": "Al Jawf",
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Qurayyat",
+            "country_id": "682",
+            "state_name": "Al Jawf",
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Sakakah",
+            "country_id": "682",
+            "state_name": "Al Jawf",
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Şuwayr",
+            "country_id": "682",
+            "state_name": "Al Jawf",
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Tabarjal",
+            "country_id": "682",
+            "state_name": "Al Jawf",
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Ţubarjal",
+            "country_id": "682",
+            "state_name": "Al Jawf",
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Madinah",
+            "country_id": "682",
+            "state_name": "Al Madinah",
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "`Ajmiyah",
+            "country_id": "682",
+            "state_name": "Al Madinah",
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "`Alya'",
+            "country_id": "682",
+            "state_name": "Al Madinah",
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "`Ushash",
+            "country_id": "682",
+            "state_name": "Al Madinah",
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "`Ushayrah",
+            "country_id": "682",
+            "state_name": "Al Madinah",
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Abū Shayţānah",
+            "country_id": "682",
+            "state_name": "Al Madinah",
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Abyar 'Ali",
+            "country_id": "682",
+            "state_name": "Al Madinah",
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Ad Dulu`",
+            "country_id": "682",
+            "state_name": "Al Madinah",
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Al `Awali",
+            "country_id": "682",
+            "state_name": "Al Madinah",
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Al `Uqul",
+            "country_id": "682",
+            "state_name": "Al Madinah",
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Al Akhal",
+            "country_id": "682",
+            "state_name": "Al Madinah",
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Al Bardiyah",
+            "country_id": "682",
+            "state_name": "Al Madinah",
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Al Biqa'",
+            "country_id": "682",
+            "state_name": "Al Madinah",
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Al Bustan",
+            "country_id": "682",
+            "state_name": "Al Madinah",
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Al Faqirah",
+            "country_id": "682",
+            "state_name": "Al Madinah",
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Al Furaysh",
+            "country_id": "682",
+            "state_name": "Al Madinah",
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Al Jabriyah",
+            "country_id": "682",
+            "state_name": "Al Madinah",
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Al Jissah",
+            "country_id": "682",
+            "state_name": "Al Madinah",
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Al Kharma'",
+            "country_id": "682",
+            "state_name": "Al Madinah",
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Al Malbanah",
+            "country_id": "682",
+            "state_name": "Al Madinah",
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Al Mufrihat",
+            "country_id": "682",
+            "state_name": "Al Madinah",
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Al Multasa",
+            "country_id": "682",
+            "state_name": "Al Madinah",
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Al Musayjid",
+            "country_id": "682",
+            "state_name": "Al Madinah",
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Al Wuday",
+            "country_id": "682",
+            "state_name": "Al Madinah",
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Al-Jafr",
+            "country_id": "682",
+            "state_name": "Al Madinah",
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Al-Ula",
+            "country_id": "682",
+            "state_name": "Al Madinah",
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "As Sadayir",
+            "country_id": "682",
+            "state_name": "Al Madinah",
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "As Safra'",
+            "country_id": "682",
+            "state_name": "Al Madinah",
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "As Sumariyah",
+            "country_id": "682",
+            "state_name": "Al Madinah",
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "As Suwayriqiyah",
+            "country_id": "682",
+            "state_name": "Al Madinah",
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Ash Shufayyah",
+            "country_id": "682",
+            "state_name": "Al Madinah",
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Asira",
+            "country_id": "682",
+            "state_name": "Al Madinah",
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Baq`a'",
+            "country_id": "682",
+            "state_name": "Al Madinah",
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Bartiyah",
+            "country_id": "682",
+            "state_name": "Al Madinah",
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Bi'r al Mashi",
+            "country_id": "682",
+            "state_name": "Al Madinah",
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Birkah",
+            "country_id": "682",
+            "state_name": "Al Madinah",
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Far`",
+            "country_id": "682",
+            "state_name": "Al Madinah",
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Fiji",
+            "country_id": "682",
+            "state_name": "Al Madinah",
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Harthiyah",
+            "country_id": "682",
+            "state_name": "Al Madinah",
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Haylat Radi al Baham",
+            "country_id": "682",
+            "state_name": "Al Madinah",
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Husayniyah",
+            "country_id": "682",
+            "state_name": "Al Madinah",
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Jadidah",
+            "country_id": "682",
+            "state_name": "Al Madinah",
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Khayf Fadil",
+            "country_id": "682",
+            "state_name": "Al Madinah",
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Madsus",
+            "country_id": "682",
+            "state_name": "Al Madinah",
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Mahattat al Hafah",
+            "country_id": "682",
+            "state_name": "Al Madinah",
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Maqrah",
+            "country_id": "682",
+            "state_name": "Al Madinah",
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Maqshush",
+            "country_id": "682",
+            "state_name": "Al Madinah",
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Masahili",
+            "country_id": "682",
+            "state_name": "Al Madinah",
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Mawarah",
+            "country_id": "682",
+            "state_name": "Al Madinah",
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Medina",
+            "country_id": "682",
+            "state_name": "Al Madinah",
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Milhah",
+            "country_id": "682",
+            "state_name": "Al Madinah",
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Nujayl",
+            "country_id": "682",
+            "state_name": "Al Madinah",
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Qaba'",
+            "country_id": "682",
+            "state_name": "Al Madinah",
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Rayyis",
+            "country_id": "682",
+            "state_name": "Al Madinah",
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Sha`tha'",
+            "country_id": "682",
+            "state_name": "Al Madinah",
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Sidi Hamzah",
+            "country_id": "682",
+            "state_name": "Al Madinah",
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Suq Suwayq",
+            "country_id": "682",
+            "state_name": "Al Madinah",
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Suqubiya",
+            "country_id": "682",
+            "state_name": "Al Madinah",
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Suwadah",
+            "country_id": "682",
+            "state_name": "Al Madinah",
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Wasitah",
+            "country_id": "682",
+            "state_name": "Al Madinah",
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Yanbu",
+            "country_id": "682",
+            "state_name": "Al Madinah",
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Adh Dhibiyah",
+            "country_id": "682",
+            "state_name": "Al-Qassim",
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Al Bukayrīyah",
+            "country_id": "682",
+            "state_name": "Al-Qassim",
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Al Fuwayliq",
+            "country_id": "682",
+            "state_name": "Al-Qassim",
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Al Mithnab",
+            "country_id": "682",
+            "state_name": "Al-Qassim",
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Al Thybiyah",
+            "country_id": "682",
+            "state_name": "Al-Qassim",
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Ar Rass",
+            "country_id": "682",
+            "state_name": "Al-Qassim",
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Buraidah",
+            "country_id": "682",
+            "state_name": "Al-Qassim",
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Buraydah",
+            "country_id": "682",
+            "state_name": "Al-Qassim",
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Dukhnah",
+            "country_id": "682",
+            "state_name": "Al-Qassim",
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Qiba",
+            "country_id": "682",
+            "state_name": "Al-Qassim",
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Tanūmah",
+            "country_id": "682",
+            "state_name": "Al-Qassim",
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Wed Alnkil",
+            "country_id": "682",
+            "state_name": "Al-Qassim",
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Abqaiq",
+            "country_id": "682",
+            "state_name": "Eastern Province",
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Al Awjām",
+            "country_id": "682",
+            "state_name": "Eastern Province",
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Al Baţţālīyah",
+            "country_id": "682",
+            "state_name": "Eastern Province",
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Al Hufūf",
+            "country_id": "682",
+            "state_name": "Eastern Province",
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Al Jafr",
+            "country_id": "682",
+            "state_name": "Eastern Province",
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Al Jubayl",
+            "country_id": "682",
+            "state_name": "Eastern Province",
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Al Khafjī",
+            "country_id": "682",
+            "state_name": "Eastern Province",
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Al Markaz",
+            "country_id": "682",
+            "state_name": "Eastern Province",
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Al Mubarraz",
+            "country_id": "682",
+            "state_name": "Eastern Province",
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Al Munayzilah",
+            "country_id": "682",
+            "state_name": "Eastern Province",
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Al Muţayrifī",
+            "country_id": "682",
+            "state_name": "Eastern Province",
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Al Qārah",
+            "country_id": "682",
+            "state_name": "Eastern Province",
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Al Qaţīf",
+            "country_id": "682",
+            "state_name": "Eastern Province",
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Al Qurayn",
+            "country_id": "682",
+            "state_name": "Eastern Province",
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Al Ubaylah",
+            "country_id": "682",
+            "state_name": "Eastern Province",
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Al-Awamiyah",
+            "country_id": "682",
+            "state_name": "Eastern Province",
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Al-Awjam",
+            "country_id": "682",
+            "state_name": "Eastern Province",
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Al-Mubarraz",
+            "country_id": "682",
+            "state_name": "Eastern Province",
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "As Saffānīyah",
+            "country_id": "682",
+            "state_name": "Eastern Province",
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Aţ Ţaraf",
+            "country_id": "682",
+            "state_name": "Eastern Province",
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "At Tūbī",
+            "country_id": "682",
+            "state_name": "Eastern Province",
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Dammam",
+            "country_id": "682",
+            "state_name": "Eastern Province",
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Dhahran",
+            "country_id": "682",
+            "state_name": "Eastern Province",
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Ha'il ",
+            "country_id": "682",
+            "state_name": "Eastern Province",
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Hafar Al-Batin",
+            "country_id": "682",
+            "state_name": "Eastern Province",
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Haradh",
+            "country_id": "682",
+            "state_name": "Eastern Province",
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Julayjilah",
+            "country_id": "682",
+            "state_name": "Eastern Province",
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Khobar",
+            "country_id": "682",
+            "state_name": "Eastern Province",
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Mulayjah",
+            "country_id": "682",
+            "state_name": "Eastern Province",
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Nariyah",
+            "country_id": "682",
+            "state_name": "Eastern Province",
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Qaisumah",
+            "country_id": "682",
+            "state_name": "Eastern Province",
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Raḩīmah",
+            "country_id": "682",
+            "state_name": "Eastern Province",
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Şafwá",
+            "country_id": "682",
+            "state_name": "Eastern Province",
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Sayhāt",
+            "country_id": "682",
+            "state_name": "Eastern Province",
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Tārūt",
+            "country_id": "682",
+            "state_name": "Eastern Province",
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Udhailiyah",
+            "country_id": "682",
+            "state_name": "Eastern Province",
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Umm as Sāhik",
+            "country_id": "682",
+            "state_name": "Eastern Province",
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Uqair",
+            "country_id": "682",
+            "state_name": "Eastern Province",
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Jubbah",
+            "country_id": "682",
+            "state_name": "Ha'il",
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Mawqaq",
+            "country_id": "682",
+            "state_name": "Ha'il",
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Qufar",
+            "country_id": "682",
+            "state_name": "Ha'il",
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Simira",
+            "country_id": "682",
+            "state_name": "Ha'il",
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Abū ‘Arīsh",
+            "country_id": "682",
+            "state_name": "Jizan",
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Abu Radif",
+            "country_id": "682",
+            "state_name": "Jizan",
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Ad Darb",
+            "country_id": "682",
+            "state_name": "Jizan",
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Ad Dur`iyah",
+            "country_id": "682",
+            "state_name": "Jizan",
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Adh Dhagharir",
+            "country_id": "682",
+            "state_name": "Jizan",
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Al `Ulayin",
+            "country_id": "682",
+            "state_name": "Jizan",
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Al `Usaylah",
+            "country_id": "682",
+            "state_name": "Jizan",
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Al Badawi",
+            "country_id": "682",
+            "state_name": "Jizan",
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Al Hadrur",
+            "country_id": "682",
+            "state_name": "Jizan",
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Al Hanashah",
+            "country_id": "682",
+            "state_name": "Jizan",
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Al Harani",
+            "country_id": "682",
+            "state_name": "Jizan",
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Al Hasamah",
+            "country_id": "682",
+            "state_name": "Jizan",
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Al Hijfar",
+            "country_id": "682",
+            "state_name": "Jizan",
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Al Jadi",
+            "country_id": "682",
+            "state_name": "Jizan",
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Al Jarādīyah",
+            "country_id": "682",
+            "state_name": "Jizan",
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Al Jawah",
+            "country_id": "682",
+            "state_name": "Jizan",
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Al Jirbah",
+            "country_id": "682",
+            "state_name": "Jizan",
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Al Karbus",
+            "country_id": "682",
+            "state_name": "Jizan",
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Al Kawahilah",
+            "country_id": "682",
+            "state_name": "Jizan",
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Al Khadra' Jizan",
+            "country_id": "682",
+            "state_name": "Jizan",
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Al Kharabah Jizan",
+            "country_id": "682",
+            "state_name": "Jizan",
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Al Kharadilah",
+            "country_id": "682",
+            "state_name": "Jizan",
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Al Khashabiyah",
+            "country_id": "682",
+            "state_name": "Jizan",
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Al Khubah",
+            "country_id": "682",
+            "state_name": "Jizan",
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Al Kirs",
+            "country_id": "682",
+            "state_name": "Jizan",
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Al Luqiyah",
+            "country_id": "682",
+            "state_name": "Jizan",
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Al Ma`ayin",
+            "country_id": "682",
+            "state_name": "Jizan",
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Al Madaya",
+            "country_id": "682",
+            "state_name": "Jizan",
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Al Mali",
+            "country_id": "682",
+            "state_name": "Jizan",
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Al Mayasam",
+            "country_id": "682",
+            "state_name": "Jizan",
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Al Qa'im",
+            "country_id": "682",
+            "state_name": "Jizan",
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Al Quful",
+            "country_id": "682",
+            "state_name": "Jizan",
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Al Qurayb",
+            "country_id": "682",
+            "state_name": "Jizan",
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Al Quwah",
+            "country_id": "682",
+            "state_name": "Jizan",
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Al Wasili",
+            "country_id": "682",
+            "state_name": "Jizan",
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "An Najamiyah",
+            "country_id": "682",
+            "state_name": "Jizan",
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Ar Rukubah",
+            "country_id": "682",
+            "state_name": "Jizan",
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Ash Shuqayq",
+            "country_id": "682",
+            "state_name": "Jizan",
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Bakhshat Yamani",
+            "country_id": "682",
+            "state_name": "Jizan",
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Farasān",
+            "country_id": "682",
+            "state_name": "Jizan",
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Ghawiyah",
+            "country_id": "682",
+            "state_name": "Jizan",
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Hamayyah",
+            "country_id": "682",
+            "state_name": "Jizan",
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Hamdah",
+            "country_id": "682",
+            "state_name": "Jizan",
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Jizan",
+            "country_id": "682",
+            "state_name": "Jizan",
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Juha Saudi Arabia",
+            "country_id": "682",
+            "state_name": "Jizan",
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Ka`lul",
+            "country_id": "682",
+            "state_name": "Jizan",
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Khabath Sa`id",
+            "country_id": "682",
+            "state_name": "Jizan",
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Khalfah",
+            "country_id": "682",
+            "state_name": "Jizan",
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Khatib Saudi Arabia",
+            "country_id": "682",
+            "state_name": "Jizan",
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Khumsiyah",
+            "country_id": "682",
+            "state_name": "Jizan",
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Khushaym",
+            "country_id": "682",
+            "state_name": "Jizan",
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Mahatah",
+            "country_id": "682",
+            "state_name": "Jizan",
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Malgocta",
+            "country_id": "682",
+            "state_name": "Jizan",
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Mislīyah",
+            "country_id": "682",
+            "state_name": "Jizan",
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Mizhirah",
+            "country_id": "682",
+            "state_name": "Jizan",
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Mukambal",
+            "country_id": "682",
+            "state_name": "Jizan",
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Mundaraq",
+            "country_id": "682",
+            "state_name": "Jizan",
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Muwassam",
+            "country_id": "682",
+            "state_name": "Jizan",
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Qitabir",
+            "country_id": "682",
+            "state_name": "Jizan",
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Quwayda'",
+            "country_id": "682",
+            "state_name": "Jizan",
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Rahwan",
+            "country_id": "682",
+            "state_name": "Jizan",
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Rawkhah",
+            "country_id": "682",
+            "state_name": "Jizan",
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Şabyā",
+            "country_id": "682",
+            "state_name": "Jizan",
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Sadiliyah",
+            "country_id": "682",
+            "state_name": "Jizan",
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Salamah",
+            "country_id": "682",
+            "state_name": "Jizan",
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Şāmitah",
+            "country_id": "682",
+            "state_name": "Jizan",
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Makkah",
+            "country_id": "682",
+            "state_name": "Makkah",
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Abu `Urwah",
+            "country_id": "682",
+            "state_name": "Makkah",
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Abu Hisani",
+            "country_id": "682",
+            "state_name": "Makkah",
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Abu Qirfah",
+            "country_id": "682",
+            "state_name": "Makkah",
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Abu Shu`ayb",
+            "country_id": "682",
+            "state_name": "Makkah",
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Ad Dabbah",
+            "country_id": "682",
+            "state_name": "Makkah",
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Ad Dawh",
+            "country_id": "682",
+            "state_name": "Makkah",
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Ad Dur",
+            "country_id": "682",
+            "state_name": "Makkah",
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Al Ābār",
+            "country_id": "682",
+            "state_name": "Makkah",
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Al Adl",
+            "country_id": "682",
+            "state_name": "Makkah",
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Al Ashraf",
+            "country_id": "682",
+            "state_name": "Makkah",
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Al Balad",
+            "country_id": "682",
+            "state_name": "Makkah",
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Al Barabir",
+            "country_id": "682",
+            "state_name": "Makkah",
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Al Bi'ar",
+            "country_id": "682",
+            "state_name": "Makkah",
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Al Birk",
+            "country_id": "682",
+            "state_name": "Makkah",
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Al Buraykah",
+            "country_id": "682",
+            "state_name": "Makkah",
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Al Fawwarah",
+            "country_id": "682",
+            "state_name": "Makkah",
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Al Faydah",
+            "country_id": "682",
+            "state_name": "Makkah",
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Al Fazz",
+            "country_id": "682",
+            "state_name": "Makkah",
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Al Gharith",
+            "country_id": "682",
+            "state_name": "Makkah",
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Al Ghassalah",
+            "country_id": "682",
+            "state_name": "Makkah",
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Al Ghulah",
+            "country_id": "682",
+            "state_name": "Makkah",
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Al Hadā",
+            "country_id": "682",
+            "state_name": "Makkah",
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Al Halaqah",
+            "country_id": "682",
+            "state_name": "Makkah",
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Al Hamimah",
+            "country_id": "682",
+            "state_name": "Makkah",
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Al Harra' Makkah",
+            "country_id": "682",
+            "state_name": "Makkah",
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Al Hawiyah",
+            "country_id": "682",
+            "state_name": "Makkah",
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Al Iskan",
+            "country_id": "682",
+            "state_name": "Makkah",
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Al Jadidah",
+            "country_id": "682",
+            "state_name": "Makkah",
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Al Jami`ah",
+            "country_id": "682",
+            "state_name": "Makkah",
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Al Jid`",
+            "country_id": "682",
+            "state_name": "Makkah",
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Al Ju`ranah",
+            "country_id": "682",
+            "state_name": "Makkah",
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Al Jumūm",
+            "country_id": "682",
+            "state_name": "Makkah",
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Al Khadra' Makkah",
+            "country_id": "682",
+            "state_name": "Makkah",
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Al Khalas",
+            "country_id": "682",
+            "state_name": "Makkah",
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Al Khamrah",
+            "country_id": "682",
+            "state_name": "Makkah",
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Al Khaydar",
+            "country_id": "682",
+            "state_name": "Makkah",
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Al Khayf",
+            "country_id": "682",
+            "state_name": "Makkah",
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Al Khulasah",
+            "country_id": "682",
+            "state_name": "Makkah",
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Al Kidwah",
+            "country_id": "682",
+            "state_name": "Makkah",
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Al Kura`",
+            "country_id": "682",
+            "state_name": "Makkah",
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Al Ma`rash",
+            "country_id": "682",
+            "state_name": "Makkah",
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Al Madiq Makkah",
+            "country_id": "682",
+            "state_name": "Makkah",
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Al Maghal",
+            "country_id": "682",
+            "state_name": "Makkah",
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Al Mahjar",
+            "country_id": "682",
+            "state_name": "Makkah",
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Al Maqrah",
+            "country_id": "682",
+            "state_name": "Makkah",
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Al Masarrah",
+            "country_id": "682",
+            "state_name": "Makkah",
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Al Masfalah",
+            "country_id": "682",
+            "state_name": "Makkah",
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Al Mashayikh",
+            "country_id": "682",
+            "state_name": "Makkah",
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Al Mathnah",
+            "country_id": "682",
+            "state_name": "Makkah",
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Al Mubarak",
+            "country_id": "682",
+            "state_name": "Makkah",
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Al Mudawwarah",
+            "country_id": "682",
+            "state_name": "Makkah",
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Al Mulayha'",
+            "country_id": "682",
+            "state_name": "Makkah",
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Al Mundassah",
+            "country_id": "682",
+            "state_name": "Makkah",
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Al Muqayti`",
+            "country_id": "682",
+            "state_name": "Makkah",
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Al Muqr",
+            "country_id": "682",
+            "state_name": "Makkah",
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Al Muwayh",
+            "country_id": "682",
+            "state_name": "Makkah",
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Al Qadimah",
+            "country_id": "682",
+            "state_name": "Makkah",
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Al Qararah",
+            "country_id": "682",
+            "state_name": "Makkah",
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Al Qaryat",
+            "country_id": "682",
+            "state_name": "Makkah",
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Al Qawba`iyah",
+            "country_id": "682",
+            "state_name": "Makkah",
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Al Qirshan",
+            "country_id": "682",
+            "state_name": "Makkah",
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Al Qu`tubah",
+            "country_id": "682",
+            "state_name": "Makkah",
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Al Qufayf",
+            "country_id": "682",
+            "state_name": "Makkah",
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Al Qushashiyah",
+            "country_id": "682",
+            "state_name": "Makkah",
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Al Ukhaydir",
+            "country_id": "682",
+            "state_name": "Makkah",
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Al Waht",
+            "country_id": "682",
+            "state_name": "Makkah",
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Ar Rabwah as Sufla",
+            "country_id": "682",
+            "state_name": "Makkah",
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Ar Rafah",
+            "country_id": "682",
+            "state_name": "Makkah",
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Ar Rawdah ash Shamaliyah",
+            "country_id": "682",
+            "state_name": "Makkah",
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Ar Rudaymah",
+            "country_id": "682",
+            "state_name": "Makkah",
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Arya`",
+            "country_id": "682",
+            "state_name": "Makkah",
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "As Sadr",
+            "country_id": "682",
+            "state_name": "Makkah",
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "As Samd ash Shamali",
+            "country_id": "682",
+            "state_name": "Makkah",
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "As Sayl al Kabir",
+            "country_id": "682",
+            "state_name": "Makkah",
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "As Sayl as Saghir",
+            "country_id": "682",
+            "state_name": "Makkah",
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "As Sifyani",
+            "country_id": "682",
+            "state_name": "Makkah",
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "As Sudayrah Makkah",
+            "country_id": "682",
+            "state_name": "Makkah",
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "As Suwadah",
+            "country_id": "682",
+            "state_name": "Makkah",
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Ash Shafā",
+            "country_id": "682",
+            "state_name": "Makkah",
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Ash Shajwah",
+            "country_id": "682",
+            "state_name": "Makkah",
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Ash Shamiyah",
+            "country_id": "682",
+            "state_name": "Makkah",
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Ash Shara'i`",
+            "country_id": "682",
+            "state_name": "Makkah",
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Ash Shaybi",
+            "country_id": "682",
+            "state_name": "Makkah",
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Ash Shi`b",
+            "country_id": "682",
+            "state_name": "Makkah",
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Ash Shishah",
+            "country_id": "682",
+            "state_name": "Makkah",
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Ash Shumaysi",
+            "country_id": "682",
+            "state_name": "Makkah",
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Ash Shuwaybit",
+            "country_id": "682",
+            "state_name": "Makkah",
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "At Tan`im",
+            "country_id": "682",
+            "state_name": "Makkah",
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "At Tarfa'",
+            "country_id": "682",
+            "state_name": "Makkah",
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "At Turqi",
+            "country_id": "682",
+            "state_name": "Makkah",
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Az Zaymah",
+            "country_id": "682",
+            "state_name": "Makkah",
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Az Zilal",
+            "country_id": "682",
+            "state_name": "Makkah",
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Az Zughbah",
+            "country_id": "682",
+            "state_name": "Makkah",
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Az Zurra`",
+            "country_id": "682",
+            "state_name": "Makkah",
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Az Zuwayb",
+            "country_id": "682",
+            "state_name": "Makkah",
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Bahrat al Qadimah",
+            "country_id": "682",
+            "state_name": "Makkah",
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Bahwil",
+            "country_id": "682",
+            "state_name": "Makkah",
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Baranah",
+            "country_id": "682",
+            "state_name": "Makkah",
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Barzah",
+            "country_id": "682",
+            "state_name": "Makkah",
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Bashm",
+            "country_id": "682",
+            "state_name": "Makkah",
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Buraykah",
+            "country_id": "682",
+            "state_name": "Makkah",
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Burayman",
+            "country_id": "682",
+            "state_name": "Makkah",
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "CITY GHRAN",
+            "country_id": "682",
+            "state_name": "Makkah",
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Dabyah",
+            "country_id": "682",
+            "state_name": "Makkah",
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Dahaban",
+            "country_id": "682",
+            "state_name": "Makkah",
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Dughaybjah",
+            "country_id": "682",
+            "state_name": "Makkah",
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Fayd",
+            "country_id": "682",
+            "state_name": "Makkah",
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Ghran",
+            "country_id": "682",
+            "state_name": "Makkah",
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Hadda'",
+            "country_id": "682",
+            "state_name": "Makkah",
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Haddat ash Sham",
+            "country_id": "682",
+            "state_name": "Makkah",
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Hadhah",
+            "country_id": "682",
+            "state_name": "Makkah",
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Hajur",
+            "country_id": "682",
+            "state_name": "Makkah",
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Halamah",
+            "country_id": "682",
+            "state_name": "Makkah",
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Husnah",
+            "country_id": "682",
+            "state_name": "Makkah",
+            "created_at": "2024-06-27 12:06:09",
+            "updated_at": "2024-06-27 12:06:09"
+        },
+        {
+            "name": "Jarwal",
+            "country_id": "682",
+            "state_name": "Makkah",
+            "created_at": "2024-06-27 12:06:10",
+            "updated_at": "2024-06-27 12:06:10"
+        },
+        {
+            "name": "Jeddah",
+            "country_id": "682",
+            "state_name": "Makkah",
+            "created_at": "2024-06-27 12:06:10",
+            "updated_at": "2024-06-27 12:06:10"
+        },
+        {
+            "name": "Julayyil",
+            "country_id": "682",
+            "state_name": "Makkah",
+            "created_at": "2024-06-27 12:06:10",
+            "updated_at": "2024-06-27 12:06:10"
+        },
+        {
+            "name": "Khumrah",
+            "country_id": "682",
+            "state_name": "Makkah",
+            "created_at": "2024-06-27 12:06:10",
+            "updated_at": "2024-06-27 12:06:10"
+        },
+        {
+            "name": "Kulakh",
+            "country_id": "682",
+            "state_name": "Makkah",
+            "created_at": "2024-06-27 12:06:10",
+            "updated_at": "2024-06-27 12:06:10"
+        },
+        {
+            "name": "Madrakah",
+            "country_id": "682",
+            "state_name": "Makkah",
+            "created_at": "2024-06-27 12:06:10",
+            "updated_at": "2024-06-27 12:06:10"
+        },
+        {
+            "name": "Mafruq",
+            "country_id": "682",
+            "state_name": "Makkah",
+            "created_at": "2024-06-27 12:06:10",
+            "updated_at": "2024-06-27 12:06:10"
+        },
+        {
+            "name": "Malakan",
+            "country_id": "682",
+            "state_name": "Makkah",
+            "created_at": "2024-06-27 12:06:10",
+            "updated_at": "2024-06-27 12:06:10"
+        },
+        {
+            "name": "Mashajji",
+            "country_id": "682",
+            "state_name": "Makkah",
+            "created_at": "2024-06-27 12:06:10",
+            "updated_at": "2024-06-27 12:06:10"
+        },
+        {
+            "name": "Masihat Mahd al Hayl",
+            "country_id": "682",
+            "state_name": "Makkah",
+            "created_at": "2024-06-27 12:06:10",
+            "updated_at": "2024-06-27 12:06:10"
+        },
+        {
+            "name": "Maskar",
+            "country_id": "682",
+            "state_name": "Makkah",
+            "created_at": "2024-06-27 12:06:10",
+            "updated_at": "2024-06-27 12:06:10"
+        },
+        {
+            "name": "Matiyah",
+            "country_id": "682",
+            "state_name": "Makkah",
+            "created_at": "2024-06-27 12:06:10",
+            "updated_at": "2024-06-27 12:06:10"
+        },
+        {
+            "name": "Mecca",
+            "country_id": "682",
+            "state_name": "Makkah",
+            "created_at": "2024-06-27 12:06:10",
+            "updated_at": "2024-06-27 12:06:10"
+        },
+        {
+            "name": "Mina",
+            "country_id": "682",
+            "state_name": "Makkah",
+            "created_at": "2024-06-27 12:06:10",
+            "updated_at": "2024-06-27 12:06:10"
+        },
+        {
+            "name": "Murshidiyah",
+            "country_id": "682",
+            "state_name": "Makkah",
+            "created_at": "2024-06-27 12:06:10",
+            "updated_at": "2024-06-27 12:06:10"
+        },
+        {
+            "name": "Mushrif",
+            "country_id": "682",
+            "state_name": "Makkah",
+            "created_at": "2024-06-27 12:06:10",
+            "updated_at": "2024-06-27 12:06:10"
+        },
+        {
+            "name": "Nughayshiyah",
+            "country_id": "682",
+            "state_name": "Makkah",
+            "created_at": "2024-06-27 12:06:10",
+            "updated_at": "2024-06-27 12:06:10"
+        },
+        {
+            "name": "Nuzlat al Faqin",
+            "country_id": "682",
+            "state_name": "Makkah",
+            "created_at": "2024-06-27 12:06:10",
+            "updated_at": "2024-06-27 12:06:10"
+        },
+        {
+            "name": "Qiya",
+            "country_id": "682",
+            "state_name": "Makkah",
+            "created_at": "2024-06-27 12:06:10",
+            "updated_at": "2024-06-27 12:06:10"
+        },
+        {
+            "name": "Quwayzah",
+            "country_id": "682",
+            "state_name": "Makkah",
+            "created_at": "2024-06-27 12:06:10",
+            "updated_at": "2024-06-27 12:06:10"
+        },
+        {
+            "name": "Rābigh",
+            "country_id": "682",
+            "state_name": "Makkah",
+            "created_at": "2024-06-27 12:06:10",
+            "updated_at": "2024-06-27 12:06:10"
+        },
+        {
+            "name": "Rabwah Ghran",
+            "country_id": "682",
+            "state_name": "Makkah",
+            "created_at": "2024-06-27 12:06:10",
+            "updated_at": "2024-06-27 12:06:10"
+        },
+        {
+            "name": "Raqiyah",
+            "country_id": "682",
+            "state_name": "Makkah",
+            "created_at": "2024-06-27 12:06:10",
+            "updated_at": "2024-06-27 12:06:10"
+        },
+        {
+            "name": "Sabuhah",
+            "country_id": "682",
+            "state_name": "Makkah",
+            "created_at": "2024-06-27 12:06:10",
+            "updated_at": "2024-06-27 12:06:10"
+        },
+        {
+            "name": "Shi`b `amir",
+            "country_id": "682",
+            "state_name": "Makkah",
+            "created_at": "2024-06-27 12:06:10",
+            "updated_at": "2024-06-27 12:06:10"
+        },
+        {
+            "name": "Shira`ayn",
+            "country_id": "682",
+            "state_name": "Makkah",
+            "created_at": "2024-06-27 12:06:10",
+            "updated_at": "2024-06-27 12:06:10"
+        },
+        {
+            "name": "Sulaym",
+            "country_id": "682",
+            "state_name": "Makkah",
+            "created_at": "2024-06-27 12:06:10",
+            "updated_at": "2024-06-27 12:06:10"
+        },
+        {
+            "name": "Sumaymah",
+            "country_id": "682",
+            "state_name": "Makkah",
+            "created_at": "2024-06-27 12:06:10",
+            "updated_at": "2024-06-27 12:06:10"
+        },
+        {
+            "name": "Suways",
+            "country_id": "682",
+            "state_name": "Makkah",
+            "created_at": "2024-06-27 12:06:10",
+            "updated_at": "2024-06-27 12:06:10"
+        },
+        {
+            "name": "Ta'if",
+            "country_id": "682",
+            "state_name": "Makkah",
+            "created_at": "2024-06-27 12:06:10",
+            "updated_at": "2024-06-27 12:06:10"
+        },
+        {
+            "name": "Tharwah",
+            "country_id": "682",
+            "state_name": "Makkah",
+            "created_at": "2024-06-27 12:06:10",
+            "updated_at": "2024-06-27 12:06:10"
+        },
+        {
+            "name": "Thuwal",
+            "country_id": "682",
+            "state_name": "Makkah",
+            "created_at": "2024-06-27 12:06:10",
+            "updated_at": "2024-06-27 12:06:10"
+        },
+        {
+            "name": "Turabah",
+            "country_id": "682",
+            "state_name": "Makkah",
+            "created_at": "2024-06-27 12:06:10",
+            "updated_at": "2024-06-27 12:06:10"
+        },
+        {
+            "name": "Usfan",
+            "country_id": "682",
+            "state_name": "Makkah",
+            "created_at": "2024-06-27 12:06:10",
+            "updated_at": "2024-06-27 12:06:10"
+        },
+        {
+            "name": "Wadi al Jalil",
+            "country_id": "682",
+            "state_name": "Makkah",
+            "created_at": "2024-06-27 12:06:10",
+            "updated_at": "2024-06-27 12:06:10"
+        },
+        {
+            "name": "Najrān",
+            "country_id": "682",
+            "state_name": "Najran",
+            "created_at": "2024-06-27 12:06:10",
+            "updated_at": "2024-06-27 12:06:10"
+        },
+        {
+            "name": "Arar",
+            "country_id": "682",
+            "state_name": "Northern Borders",
+            "created_at": "2024-06-27 12:06:10",
+            "updated_at": "2024-06-27 12:06:10"
+        },
+        {
+            "name": "Nisab",
+            "country_id": "682",
+            "state_name": "Northern Borders",
+            "created_at": "2024-06-27 12:06:10",
+            "updated_at": "2024-06-27 12:06:10"
+        },
+        {
+            "name": "Turaif",
+            "country_id": "682",
+            "state_name": "Northern Borders",
+            "created_at": "2024-06-27 12:06:10",
+            "updated_at": "2024-06-27 12:06:10"
+        },
+        {
+            "name": "Umm Radamah",
+            "country_id": "682",
+            "state_name": "Northern Borders",
+            "created_at": "2024-06-27 12:06:10",
+            "updated_at": "2024-06-27 12:06:10"
+        },
+        {
+            "name": "Ad Dawādimī",
+            "country_id": "682",
+            "state_name": "Riyadh",
+            "created_at": "2024-06-27 12:06:10",
+            "updated_at": "2024-06-27 12:06:10"
+        },
+        {
+            "name": "Ad Dilam",
+            "country_id": "682",
+            "state_name": "Riyadh",
+            "created_at": "2024-06-27 12:06:10",
+            "updated_at": "2024-06-27 12:06:10"
+        },
+        {
+            "name": "Afif",
+            "country_id": "682",
+            "state_name": "Riyadh",
+            "created_at": "2024-06-27 12:06:10",
+            "updated_at": "2024-06-27 12:06:10"
+        },
+        {
+            "name": "Ain AlBaraha",
+            "country_id": "682",
+            "state_name": "Riyadh",
+            "created_at": "2024-06-27 12:06:10",
+            "updated_at": "2024-06-27 12:06:10"
+        },
+        {
+            "name": "Al Arţāwīyah",
+            "country_id": "682",
+            "state_name": "Riyadh",
+            "created_at": "2024-06-27 12:06:10",
+            "updated_at": "2024-06-27 12:06:10"
+        },
+        {
+            "name": "Al Bir",
+            "country_id": "682",
+            "state_name": "Riyadh",
+            "created_at": "2024-06-27 12:06:10",
+            "updated_at": "2024-06-27 12:06:10"
+        },
+        {
+            "name": "Al Hair",
+            "country_id": "682",
+            "state_name": "Riyadh",
+            "created_at": "2024-06-27 12:06:10",
+            "updated_at": "2024-06-27 12:06:10"
+        },
+        {
+            "name": "Al Jurayfah",
+            "country_id": "682",
+            "state_name": "Riyadh",
+            "created_at": "2024-06-27 12:06:10",
+            "updated_at": "2024-06-27 12:06:10"
+        },
+        {
+            "name": "Al Kharj",
+            "country_id": "682",
+            "state_name": "Riyadh",
+            "created_at": "2024-06-27 12:06:10",
+            "updated_at": "2024-06-27 12:06:10"
+        },
+        {
+            "name": "Ar Rayn",
+            "country_id": "682",
+            "state_name": "Riyadh",
+            "created_at": "2024-06-27 12:06:10",
+            "updated_at": "2024-06-27 12:06:10"
+        },
+        {
+            "name": "As Salamiyah",
+            "country_id": "682",
+            "state_name": "Riyadh",
+            "created_at": "2024-06-27 12:06:10",
+            "updated_at": "2024-06-27 12:06:10"
+        },
+        {
+            "name": "As Sulayyil",
+            "country_id": "682",
+            "state_name": "Riyadh",
+            "created_at": "2024-06-27 12:06:10",
+            "updated_at": "2024-06-27 12:06:10"
+        },
+        {
+            "name": "Az Zulfī",
+            "country_id": "682",
+            "state_name": "Riyadh",
+            "created_at": "2024-06-27 12:06:10",
+            "updated_at": "2024-06-27 12:06:10"
+        },
+        {
+            "name": "Dawadmi",
+            "country_id": "682",
+            "state_name": "Riyadh",
+            "created_at": "2024-06-27 12:06:10",
+            "updated_at": "2024-06-27 12:06:10"
+        },
+        {
+            "name": "Diriyah",
+            "country_id": "682",
+            "state_name": "Riyadh",
+            "created_at": "2024-06-27 12:06:10",
+            "updated_at": "2024-06-27 12:06:10"
+        },
+        {
+            "name": "Harmah",
+            "country_id": "682",
+            "state_name": "Riyadh",
+            "created_at": "2024-06-27 12:06:10",
+            "updated_at": "2024-06-27 12:06:10"
+        },
+        {
+            "name": "Jalajil",
+            "country_id": "682",
+            "state_name": "Riyadh",
+            "created_at": "2024-06-27 12:06:10",
+            "updated_at": "2024-06-27 12:06:10"
+        },
+        {
+            "name": "Layla",
+            "country_id": "682",
+            "state_name": "Riyadh",
+            "created_at": "2024-06-27 12:06:10",
+            "updated_at": "2024-06-27 12:06:10"
+        },
+        {
+            "name": "Manfuha",
+            "country_id": "682",
+            "state_name": "Riyadh",
+            "created_at": "2024-06-27 12:06:10",
+            "updated_at": "2024-06-27 12:06:10"
+        },
+        {
+            "name": "Marāt",
+            "country_id": "682",
+            "state_name": "Riyadh",
+            "created_at": "2024-06-27 12:06:10",
+            "updated_at": "2024-06-27 12:06:10"
+        },
+        {
+            "name": "Najan",
+            "country_id": "682",
+            "state_name": "Riyadh",
+            "created_at": "2024-06-27 12:06:10",
+            "updated_at": "2024-06-27 12:06:10"
+        },
+        {
+            "name": "Riyadh",
+            "country_id": "682",
+            "state_name": "Riyadh",
+            "created_at": "2024-06-27 12:06:10",
+            "updated_at": "2024-06-27 12:06:10"
+        },
+        {
+            "name": "Sājir",
+            "country_id": "682",
+            "state_name": "Riyadh",
+            "created_at": "2024-06-27 12:06:10",
+            "updated_at": "2024-06-27 12:06:10"
+        },
+        {
+            "name": "shokhaibٍ",
+            "country_id": "682",
+            "state_name": "Riyadh",
+            "created_at": "2024-06-27 12:06:10",
+            "updated_at": "2024-06-27 12:06:10"
+        },
+        {
+            "name": "Tumayr",
+            "country_id": "682",
+            "state_name": "Riyadh",
+            "created_at": "2024-06-27 12:06:10",
+            "updated_at": "2024-06-27 12:06:10"
+        },
+        {
+            "name": "Al Wajh",
+            "country_id": "682",
+            "state_name": "Tabuk",
+            "created_at": "2024-06-27 12:06:10",
+            "updated_at": "2024-06-27 12:06:10"
+        },
+        {
+            "name": "Duba",
+            "country_id": "682",
+            "state_name": "Tabuk",
+            "created_at": "2024-06-27 12:06:10",
+            "updated_at": "2024-06-27 12:06:10"
+        },
+        {
+            "name": "Tabuk",
+            "country_id": "682",
+            "state_name": "Tabuk",
+            "created_at": "2024-06-27 12:06:10",
+            "updated_at": "2024-06-27 12:06:10"
+        },
+        {
+            "name": "Umm Lajj",
+            "country_id": "682",
+            "state_name": "Tabuk",
+            "created_at": "2024-06-27 12:06:10",
+            "updated_at": "2024-06-27 12:06:10"
+        },
+        {
+            "name": "Adam",
+            "country_id": "512",
+            "state_name": "Ad Dakhiliyah",
+            "created_at": "2024-06-27 12:06:10",
+            "updated_at": "2024-06-27 12:06:10"
+        },
+        {
+            "name": "Bahlā’",
+            "country_id": "512",
+            "state_name": "Ad Dakhiliyah",
+            "created_at": "2024-06-27 12:06:10",
+            "updated_at": "2024-06-27 12:06:10"
+        },
+        {
+            "name": "Bidbid",
+            "country_id": "512",
+            "state_name": "Ad Dakhiliyah",
+            "created_at": "2024-06-27 12:06:10",
+            "updated_at": "2024-06-27 12:06:10"
+        },
+        {
+            "name": "Izkī",
+            "country_id": "512",
+            "state_name": "Ad Dakhiliyah",
+            "created_at": "2024-06-27 12:06:10",
+            "updated_at": "2024-06-27 12:06:10"
+        },
+        {
+            "name": "Nizwá",
+            "country_id": "512",
+            "state_name": "Ad Dakhiliyah",
+            "created_at": "2024-06-27 12:06:10",
+            "updated_at": "2024-06-27 12:06:10"
+        },
+        {
+            "name": "Sufālat Samā’il",
+            "country_id": "512",
+            "state_name": "Ad Dakhiliyah",
+            "created_at": "2024-06-27 12:06:10",
+            "updated_at": "2024-06-27 12:06:10"
+        },
+        {
+            "name": "‘Ibrī",
+            "country_id": "512",
+            "state_name": "Ad Dhahirah",
+            "created_at": "2024-06-27 12:06:10",
+            "updated_at": "2024-06-27 12:06:10"
+        },
+        {
+            "name": "Yanqul",
+            "country_id": "512",
+            "state_name": "Ad Dhahirah",
+            "created_at": "2024-06-27 12:06:10",
+            "updated_at": "2024-06-27 12:06:10"
+        },
+        {
+            "name": "Al Khābūrah",
+            "country_id": "512",
+            "state_name": "Al Batinah North",
+            "created_at": "2024-06-27 12:06:10",
+            "updated_at": "2024-06-27 12:06:10"
+        },
+        {
+            "name": "As Suwayq",
+            "country_id": "512",
+            "state_name": "Al Batinah North",
+            "created_at": "2024-06-27 12:06:10",
+            "updated_at": "2024-06-27 12:06:10"
+        },
+        {
+            "name": "Liwá",
+            "country_id": "512",
+            "state_name": "Al Batinah North",
+            "created_at": "2024-06-27 12:06:10",
+            "updated_at": "2024-06-27 12:06:10"
+        },
+        {
+            "name": "Şaḩam",
+            "country_id": "512",
+            "state_name": "Al Batinah North",
+            "created_at": "2024-06-27 12:06:10",
+            "updated_at": "2024-06-27 12:06:10"
+        },
+        {
+            "name": "Shināş",
+            "country_id": "512",
+            "state_name": "Al Batinah North",
+            "created_at": "2024-06-27 12:06:10",
+            "updated_at": "2024-06-27 12:06:10"
+        },
+        {
+            "name": "Sohar",
+            "country_id": "512",
+            "state_name": "Al Batinah North",
+            "created_at": "2024-06-27 12:06:10",
+            "updated_at": "2024-06-27 12:06:10"
+        },
+        {
+            "name": "Barkā’",
+            "country_id": "512",
+            "state_name": "Al Batinah Region",
+            "created_at": "2024-06-27 12:06:10",
+            "updated_at": "2024-06-27 12:06:10"
+        },
+        {
+            "name": "Bayt al ‘Awābī",
+            "country_id": "512",
+            "state_name": "Al Batinah Region",
+            "created_at": "2024-06-27 12:06:10",
+            "updated_at": "2024-06-27 12:06:10"
+        },
+        {
+            "name": "Oman Smart Future City",
+            "country_id": "512",
+            "state_name": "Al Batinah Region",
+            "created_at": "2024-06-27 12:06:10",
+            "updated_at": "2024-06-27 12:06:10"
+        },
+        {
+            "name": "Rustaq",
+            "country_id": "512",
+            "state_name": "Al Batinah Region",
+            "created_at": "2024-06-27 12:06:10",
+            "updated_at": "2024-06-27 12:06:10"
+        },
+        {
+            "name": "Al Buraymī",
+            "country_id": "512",
+            "state_name": "Al Buraimi",
+            "created_at": "2024-06-27 12:06:10",
+            "updated_at": "2024-06-27 12:06:10"
+        },
+        {
+            "name": "Haymā’",
+            "country_id": "512",
+            "state_name": "Al Wusta",
+            "created_at": "2024-06-27 12:06:10",
+            "updated_at": "2024-06-27 12:06:10"
+        },
+        {
+            "name": "Sur",
+            "country_id": "512",
+            "state_name": "Ash Sharqiyah Region",
+            "created_at": "2024-06-27 12:06:10",
+            "updated_at": "2024-06-27 12:06:10"
+        },
+        {
+            "name": "Şalālah",
+            "country_id": "512",
+            "state_name": "Dhofar",
+            "created_at": "2024-06-27 12:06:10",
+            "updated_at": "2024-06-27 12:06:10"
+        },
+        {
+            "name": "Dib Dibba",
+            "country_id": "512",
+            "state_name": "Musandam",
+            "created_at": "2024-06-27 12:06:10",
+            "updated_at": "2024-06-27 12:06:10"
+        },
+        {
+            "name": "Khasab",
+            "country_id": "512",
+            "state_name": "Musandam",
+            "created_at": "2024-06-27 12:06:10",
+            "updated_at": "2024-06-27 12:06:10"
+        },
+        {
+            "name": "Madḩā’ al Jadīdah",
+            "country_id": "512",
+            "state_name": "Musandam",
+            "created_at": "2024-06-27 12:06:10",
+            "updated_at": "2024-06-27 12:06:10"
+        },
+        {
+            "name": "Bawshar",
+            "country_id": "512",
+            "state_name": "Muscat",
+            "created_at": "2024-06-27 12:06:10",
+            "updated_at": "2024-06-27 12:06:10"
+        },
+        {
+            "name": "Muscat",
+            "country_id": "512",
+            "state_name": "Muscat",
+            "created_at": "2024-06-27 12:06:10",
+            "updated_at": "2024-06-27 12:06:10"
+        },
+        {
+            "name": "Seeb",
+            "country_id": "512",
+            "state_name": "Muscat",
+            "created_at": "2024-06-27 12:06:10",
+            "updated_at": "2024-06-27 12:06:10"
+        }
+    ]
+}
