@@ -22,12 +22,7 @@ This platform allows users to explore destinations, check packages, and book the
 
 ---
 
-## 🔐 Admin Panel Access
-
-| URL | [https://tour-travel.deshicreative.com/login](https://tour-travel.deshicreative.com/login) |
-|-----|------------------------------------------------------------------------------------------------|
-| Email | gmzesan7767@gmail.com |
-| Password | 12345678aA |
+Admin login details are not published here. Run `php artisan migrate --seed` to create the seeded admin account.
 
 ---
 
